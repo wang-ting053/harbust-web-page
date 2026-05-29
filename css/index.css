@@ -108,6 +108,7 @@
         width: 182px;
         background-color: white;
         position: absolute;
+        z-index: 5;
         top: 0;
         left: 0;
        
